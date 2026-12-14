@@ -1,0 +1,35 @@
+{
+  "trained_at": "2026-12-14T11:54:30.195258",
+  "algorithm": "Linear Regression",
+  "training_months": 2,
+  "testing_months": 1,
+  "total_months": 3,
+  "train_period": {
+    "start": "2026-09",
+    "end": "2026-10"
+  },
+  "test_period": {
+    "start": "2026-11",
+    "end": "2026-11"
+  },
+  "model_coefficients": {
+    "slope": -10396.719999999992,
+    "intercept": 42276.71999999999
+  },
+  "metrics": {
+    "train_mae": 0.0,
+    "test_mae": 757.78,
+    "train_mse": 0.0,
+    "test_mse": 574230.53,
+    "train_rmse": 0.0,
+    "test_rmse": 757.78,
+    "train_r2": 1.0,
+    "test_r2": NaN,
+    "train_mae_percentage": 0.0,
+    "test_mae_percentage": 3.41,
+    "avg_train_expense": 37078.36,
+    "avg_test_expense": 22241.06,
+    "quality": "Poor",
+    "interpretation": "Model performance is limited, need more historical data or better features"
+  }
+}

@@ -1,0 +1,201 @@
+description,category
+Grocery shopping at Walmart,Food
+Lunch at McDonald's with colleagues,Food
+Coffee and bagel at Starbucks,Food
+Weekly vegetables and fruits from market,Food
+Pizza delivery from Domino's for dinner,Food
+Breakfast sandwich at Dunkin Donuts,Food
+Restaurant bill at Olive Garden,Food
+Ice cream from Baskin Robbins,Food
+Snacks and drinks from 7-Eleven,Food
+Dinner at Chinese restaurant,Food
+Bought chicken and rice from supermarket,Food
+Food delivery through Uber Eats,Food
+Bakery items from local shop,Food
+Tea and cookies at cafe,Food
+Meal prep groceries for the week,Food
+Fast food at KFC,Food
+Sushi takeout from restaurant,Food
+Monthly grocery shopping at Costco,Food
+Milk bread and eggs from store,Food
+Organic produce from farmers market,Food
+Uber ride to office,Transport
+Monthly bus pass purchase,Transport
+Gasoline fill-up at Shell station,Transport
+Taxi fare to airport,Transport
+Metro card recharge,Transport
+Car maintenance and oil change,Transport
+Bike repair at local shop,Transport
+Train ticket for commute,Transport
+Parking fee at shopping mall,Transport
+Auto rickshaw to downtown,Transport
+Lyft ride to restaurant,Transport
+Car wash and cleaning,Transport
+Toll charges on highway,Transport
+Flight ticket booking,Transport
+Vehicle registration renewal,Transport
+Tire replacement for car,Transport
+Motorcycle fuel,Transport
+Public transport day pass,Transport
+Cab fare in rain,Transport
+Bus fare for city travel,Transport
+New shoes from Nike store,Shopping
+Bought jeans at H&M,Shopping
+Electronics purchase from Best Buy,Shopping
+Books from Amazon online,Shopping
+Clothing from Zara,Shopping
+Laptop accessories,Shopping
+Phone case and screen protector,Shopping
+Kitchen utensils shopping,Shopping
+Home decoration items,Shopping
+Gift for friend's birthday,Shopping
+Furniture from IKEA,Shopping
+Stationery supplies,Shopping
+Sports equipment purchase,Shopping
+Toys for kids,Shopping
+Jewelry from local store,Shopping
+Watch purchase,Shopping
+Handbag from outlet mall,Shopping
+Sunglasses shopping,Shopping
+Garden tools and supplies,Shopping
+Pet supplies from pet store,Shopping
+Electricity bill payment,Bills
+Water bill for the month,Bills
+Internet and WiFi charges,Bills
+Mobile phone bill,Bills
+Credit card payment,Bills
+Gas bill payment,Bills
+Home insurance premium,Bills
+Property tax payment,Bills
+Streaming services subscription,Bills
+Gym membership fee,Bills
+Apartment maintenance charges,Bills
+Cable TV subscription,Bills
+Newspaper subscription,Bills
+Cloud storage monthly fee,Bills
+Music streaming service,Bills
+Magazine subscription renewal,Bills
+HOA fees payment,Bills
+Sewage charges,Bills
+Trash collection fee,Bills
+Parking space monthly rent,Bills
+Doctor consultation fee,Healthcare
+Medicine purchase from pharmacy,Healthcare
+Dental checkup and cleaning,Healthcare
+Eye examination charges,Healthcare
+Lab tests and blood work,Healthcare
+Hospital emergency visit,Healthcare
+Physical therapy session,Healthcare
+Vaccination shots,Healthcare
+Health insurance premium,Healthcare
+Prescription medication refill,Healthcare
+X-ray and diagnostic imaging,Healthcare
+Mental health counseling,Healthcare
+Physiotherapy treatment,Healthcare
+Annual health checkup,Healthcare
+Vitamins and supplements,Healthcare
+First aid supplies,Healthcare
+Chiropractor appointment,Healthcare
+Dermatology consultation,Healthcare
+Surgery medical expenses,Healthcare
+Medical equipment purchase,Healthcare
+Movie tickets for weekend,Entertainment
+Concert tickets purchase,Entertainment
+Amusement park entry fee,Entertainment
+Bowling with friends,Entertainment
+Video game purchase on Steam,Entertainment
+Museum entry ticket,Entertainment
+Spa and massage session,Entertainment
+Sports event tickets,Entertainment
+Theater show tickets,Entertainment
+Mini golf outing,Entertainment
+Paintball activity,Entertainment
+Escape room experience,Entertainment
+Zoo visit with family,Entertainment
+Arcade games,Entertainment
+Karaoke night out,Entertainment
+Comedy show tickets,Entertainment
+Beach resort day pass,Entertainment
+Water park tickets,Entertainment
+Art gallery visit,Entertainment
+Music festival pass,Entertainment
+Online course fee for Python,Education
+College tuition payment,Education
+School supplies and textbooks,Education
+Certification exam fee,Education
+Language learning app subscription,Education
+Workshop registration fee,Education
+Private tutoring sessions,Education
+Library late fee,Education
+Professional development seminar,Education
+Udemy course purchase,Education
+School uniform and bags,Education
+Educational software license,Education
+Research materials purchase,Education
+Conference registration,Education
+Training program enrollment,Education
+Music lessons monthly fee,Education
+Art class registration,Education
+Coding bootcamp payment,Education
+SAT exam registration,Education
+Graduate school application fee,Education
+Hotel booking for vacation,Travel
+Flight tickets for family trip,Travel
+Travel insurance purchase,Travel
+Passport renewal fee,Travel
+Visa application charges,Travel
+Luggage and travel bags,Travel
+Travel agency booking fee,Travel
+Airport lounge access,Travel
+Foreign currency exchange,Travel
+Rental car booking,Travel
+Travel guidebook purchase,Travel
+Vacation package deal,Travel
+Cruise ship booking,Travel
+Hostel accommodation,Travel
+Tour guide service fee,Travel
+Travel adapter and accessories,Travel
+Backpacking gear,Travel
+Beach resort booking,Travel
+Travel vaccinations,Travel
+International roaming charges,Travel
+Haircut at salon,Personal Care
+Cosmetics purchase,Personal Care
+Skincare products shopping,Personal Care
+Perfume and cologne,Personal Care
+Spa facial treatment,Personal Care
+Nail salon manicure,Personal Care
+Shaving supplies,Personal Care
+Shampoo and conditioner,Personal Care
+Toothpaste and dental care,Personal Care
+Gym workout supplements,Personal Care
+Yoga class fee,Personal Care
+Massage therapy session,Personal Care
+Beauty salon services,Personal Care
+Makeup products,Personal Care
+Body lotion and moisturizer,Personal Care
+Hair coloring service,Personal Care
+Waxing appointment,Personal Care
+Fitness trainer session,Personal Care
+Meditation app subscription,Personal Care
+Personal hygiene products,Personal Care
+Monthly rent payment,Housing
+Home repair and maintenance,Housing
+Furniture assembly service,Housing
+Painting and renovation,Housing
+Plumbing repair charges,Housing
+Electrical work at home,Housing
+Pest control service,Housing
+Locksmith service fee,Housing
+Carpet cleaning service,Housing
+Window cleaning charges,Housing
+Air conditioning repair,Housing
+Roof repair expenses,Housing
+Appliance repair service,Housing
+Home security system,Housing
+Moving and relocation charges,Housing
+Storage unit rental,Housing
+Home improvement materials,Housing
+Garden landscaping service,Housing
+Chimney cleaning,Housing
+Home inspection fee,Housing

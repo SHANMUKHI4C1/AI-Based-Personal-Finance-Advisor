@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinCore Analytics - API Integration Test</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+        h1, h2 {
+            color: #333;
+        }
+        button {
+            background: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            margin: 5px;
+        }
+        button:hover {
+            background: #45a049;
+        }
+        button.danger {
+            background: #f44336;
+        }
+        button.danger:hover {
+            background: #da190b;
+        }
+        .result {
+            background: #f9f9f9;
+            padding: 15px;
+            border-radius: 4px;
+            margin-top: 10px;
+            white-space: pre-wrap;
+            font-family: monospace;
+            max-height: 400px;
+            overflow-y: auto;
+        }
+        .success {
+            color: #4CAF50;
+            font-weight: bold;
+        }
+        .error {
+            color: #f44336;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>🧪 FinCore Analytics - API Integration Test</h1>
+    
+    <div class="container">
+        <h2>📊 Backend Status</h2>
+        <button onclick="testBackendHealth()">Test Backend Health</button>
+        <div id="healthResult" class="result"></div>
+    </div>
+    
+    <div class="container">
+        <h2>💰 Income API Tests</h2>
+        <button onclick="createTestIncome()">Create Test Income</button>
+        <button onclick="getAllIncome()">Get All Income</button>
+        <div id="incomeResult" class="result"></div>
+    </div>
+    
+    <div class="container">
+        <h2>💳 Expense API Tests</h2>
+        <button class="danger" onclick="createTestExpense()">Create Test Expense</button>
+        <button onclick="getAllExpenses()">Get All Expenses</button>
+        <div id="expenseResult" class="result"></div>
+    </div>
+
+    <script>
+        const API_BASE = 'http://localhost:5000/api';
+        
+        async function testBackendHealth() {
+            const resultDiv = document.getElementById('healthResult');
+            resultDiv.textContent = 'Testing...';
+            
+            try {
+                const response = await fetch(`${API_BASE}/health`);
+                const data = await response.json();
+                resultDiv.innerHTML = `<span class="success">✓ Backend is healthy!</span>\n${JSON.stringify(data, null, 2)}`;
+            } catch (error) {
+                resultDiv.innerHTML = `<span class="error">✗ Error:</span> ${error.message}`;
+            }
+        }
+        
+        async function createTestIncome() {
+            const resultDiv = document.getElementById('incomeResult');
+            resultDiv.textContent = 'Creating income...';
+            
+            const testIncome = {
+                title: 'Test Income ' + new Date().toLocaleTimeString(),
+                amount: Math.floor(Math.random() * 10000) + 1000,
+                category: 'Employment',
+                date: new Date().toISOString().split('T')[0],
+                description: 'Test income from integration test'
+            };
+            
+            try {
+                const response = await fetch(`${API_BASE}/income`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(testIncome)
+                });
+                const data = await response.json();
+                
+                if (response.ok) {
+                    resultDiv.innerHTML = `<span class="success">✓ Income created successfully!</span>\n${JSON.stringify(data, null, 2)}`;
+                } else {
+                    resultDiv.innerHTML = `<span class="error">✗ Error ${response.status}:</span>\n${JSON.stringify(data, null, 2)}`;
+                }
+            } catch (error) {
+                resultDiv.innerHTML = `<span class="error">✗ Error:</span> ${error.message}`;
+            }
+        }
+        
+        async function getAllIncome() {
+            const resultDiv = document.getElementById('incomeResult');
+            resultDiv.textContent = 'Fetching income records...';
+            
+            try {
+                const response = await fetch(`${API_BASE}/income`);
+                const data = await response.json();
+                resultDiv.innerHTML = `<span class="success">✓ Retrieved ${data.count} income records</span>\n${JSON.stringify(data, null, 2)}`;
+            } catch (error) {
+                resultDiv.innerHTML = `<span class="error">✗ Error:</span> ${error.message}`;
+            }
+        }
+        
+        async function createTestExpense() {
+            const resultDiv = document.getElementById('expenseResult');
+            resultDiv.textContent = 'Creating expense...';
+            
+            const categories = ['Food', 'Transport', 'Entertainment', 'Shopping'];
+            const testExpense = {
+                title: 'Test Expense ' + new Date().toLocaleTimeString(),
+                amount: Math.floor(Math.random() * 500) + 50,
+                category: categories[Math.floor(Math.random() * categories.length)],
+                date: new Date().toISOString().split('T')[0],
+                description: 'Test expense from integration test'
+            };
+            
+            try {
+                const response = await fetch(`${API_BASE}/expenses`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(testExpense)
+                });
+                const data = await response.json();
+                
+                if (response.ok) {
+                    resultDiv.innerHTML = `<span class="success">✓ Expense created successfully!</span>\n${JSON.stringify(data, null, 2)}`;
+                } else {
+                    resultDiv.innerHTML = `<span class="error">✗ Error ${response.status}:</span>\n${JSON.stringify(data, null, 2)}`;
+                }
+            } catch (error) {
+                resultDiv.innerHTML = `<span class="error">✗ Error:</span> ${error.message}`;
+            }
+        }
+        
+        async function getAllExpenses() {
+            const resultDiv = document.getElementById('expenseResult');
+            resultDiv.textContent = 'Fetching expense records...';
+            
+            try {
+                const response = await fetch(`${API_BASE}/expenses`);
+                const data = await response.json();
+                resultDiv.innerHTML = `<span class="success">✓ Retrieved ${data.count} expense records</span>\n${JSON.stringify(data, null, 2)}`;
+            } catch (error) {
+                resultDiv.innerHTML = `<span class="error">✗ Error:</span> ${error.message}`;
+            }
+        }
+        
+        // Auto-test on load
+        window.onload = () => {
+            testBackendHealth();
+        };
+    </script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+{
+  "model_name": "expense_categorizer",
+  "algorithm": "MultinomialNB + TF-IDF",
+  "trained_at": "2026-12-08T14:19:55.521030",
+  "training_records": 160,
+  "testing_records": 40,
+  "total_records": 200,
+  "train_accuracy": 0.9875,
+  "test_accuracy": 0.3,
+  "categories": [
+    "Bills",
+    "Education",
+    "Entertainment",
+    "Food",
+    "Healthcare",
+    "Housing",
+    "Personal Care",
+    "Shopping",
+    "Transport",
+    "Travel"
+  ],
+  "vocabulary_size": 500,
+  "tfidf_params": {
+    "max_features": 500,
+    "ngram_range": [
+      1,
+      3
+    ],
+    "min_df": 1,
+    "max_df": 0.9,
+    "sublinear_tf": true
+  },
+  "model_params": {
+    "alpha": 1.0
+  }
+}
